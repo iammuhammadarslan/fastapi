@@ -32,8 +32,6 @@ from app.main import app  # noqa: F401 (imported but used by uvicorn, not direct
 if __name__ == "__main__":
     import uvicorn
 
-import utils.transport
-import utils.session
     # uvicorn.run() → starts the ASGI server programmatically
     # "main:app"    → tells uvicorn to import `app` from `main.py`
     #                 (same as running: uvicorn main:app from the terminal)
