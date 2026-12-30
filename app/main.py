@@ -28,8 +28,6 @@ from app.middleware.logging import RequestLoggingMiddleware
 from app.websockets.chat import router as ws_router
 
 
-import utils.transport
-import utils.session
 # ── Lifespan ──────────────────────────────────────────────────────────────────
 
 # @asynccontextmanager → makes this function work as a context manager
